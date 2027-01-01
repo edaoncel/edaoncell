@@ -16,6 +16,7 @@
     --grm-accent: #b3401f;
     --zarif-accent: #b3401f;
     --portfolyo-accent: #b3401f;
+    --alveral-accent: #b3401f;
     --font-display: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
     --font-elegant: 'Cormorant Garamond', serif;
@@ -36,6 +37,7 @@
     --line: rgba(255,255,255,0.12);
     --panel: rgba(20,20,20,0.55);
   }
+  body[data-mood="alveral"] { --mood-accent: var(--alveral-accent); }
   body[data-mood="grm"] { --mood-accent: var(--grm-accent); }
   body[data-mood="zarif"] { --mood-accent: var(--zarif-accent); }
   body[data-mood="portfolyo"] { --mood-accent: var(--portfolyo-accent); }
@@ -76,15 +78,15 @@
 
 @media (max-width: 640px) {
   .side-nav {
-    top: auto;        
-    bottom: 20px;    
-    right: 20px;    
-    transform: none; 
+    top: auto;
+    bottom: 20px;
+    right: 20px;
+    transform: none;
     flex-direction: column;
     align-items: flex-end;
     gap: 10px;
   }
-  
+
   .side-nav a,
   .side-nav button {
     max-width: calc(100vw - 40px);
@@ -104,21 +106,20 @@
   }
 
   .video-wrapper {
-    width: 100%;       
-    display: flex;       
-    justify-content: center; 
-    align-items: center;   
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     overflow: hidden;
     border-radius: 12px;
-    }
+  }
 
-    .project-video {
-        width: 100%;          
-        height: auto;        
-        object-fit: contain; 
-        display: block;
-    }
-
+  .project-video {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
 
 .project-section {
     min-height: 100vh;
@@ -280,9 +281,6 @@
   .intro h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.4; }
   .intro h2 strong { color: var(--text); font-weight: 700; }
 
-  
-
-
   .divider { min-height: 40vh; align-items: center; justify-content: center; }
   .divider .line { width: 1px; height: 90px; background: linear-gradient(to bottom, transparent, var(--text-dim), transparent); }
 
@@ -341,6 +339,54 @@
       Fikirleri dijital gerçekliğe dönüştüren, ölçeklenebilir ve kullanıcı odaklı <b>çözümler geliştiriyorum.</b>
     </h2>
   </section>
+
+<section id="alveral-site" class="project-section">
+  <div class="project-card fade-in">
+    <span class="project-tag">Canlı E-Ticaret Sitesi</span>
+    <h2>Alveral Site</h2>
+    <div class="video-wrapper">
+      <video class="project-video" autoplay loop muted playsinline>
+        <source src="img/alveralsite.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="desc">
+      Laravel mimarisiyle geliştirdiğim ve canlıda yayınlanan e-ticaret vitrini. Kategori, marka ve varyant odaklı gezinme, kampanya yerleşimleri ve mobil uyumlu arayüzüyle son kullanıcıya hızlı bir alışveriş deneyimi sunar.
+    </p>
+    <ul class="project-list">
+      <li><span class="num">01</span> Laravel (Canlı Vitrin)</li>
+      <li><span class="num">02</span> PHP & MySQL</li>
+      <li><span class="num">03</span> Kategori, Marka & Varyant Akışı</li>
+      <li><span class="num">04</span> Responsive UI & JS</li>
+    </ul>
+    <a href="https://alveral.com.tr/" target="_blank" rel="noopener noreferrer" class="project-cta">Canlı Siteyi İncele →</a>
+  </div>
+</section>
+
+<section class="divider"><div class="line"></div></section>
+
+<section id="alveral-panel" class="project-section">
+  <div class="project-card fade-in">
+    <span class="project-tag">Laravel Yönetim Paneli</span>
+    <h2>Alveral Panel</h2>
+    <div class="video-wrapper">
+      <video class="project-video" autoplay loop muted playsinline>
+        <source src="img/alveralpanel.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="desc">
+      Alveral e-ticaret platformunun arka yüz operasyonlarını tek merkezden yönetmek için geliştirdiğim özel Laravel yönetim paneli. Ürün, stok, fiyat, kategori, sipariş ve XML içe aktarım/senkronizasyon süreçlerini düzenli ve hatasız şekilde yürütür.
+    </p>
+    <ul class="project-list">
+      <li><span class="num">01</span> Laravel Admin Panel</li>
+      <li><span class="num">02</span> Ürün, Varyant, Fiyat & Stok Yönetimi</li>
+      <li><span class="num">03</span> XML İçe Aktarım & Senkronizasyon</li>
+      <li><span class="num">04</span> Sipariş, Müşteri & İçerik Kontrolü</li>
+    </ul>
+    <a href="https://alveral.com.tr/" target="_blank" rel="noopener noreferrer" class="project-cta">Canlı Projeyi Gör →</a>
+  </div>
+</section>
+
+<section class="divider"><div class="line"></div></section>
 
 <section id="oncel-perde" class="project-section">
   <div class="project-card fade-in">
@@ -443,7 +489,7 @@
   <section id="iletisim" class="contact">
     <div class="eyebrow fade-in">İletişim</div>
     <h2 class="fade-in">Bir proje mi konuşmak istiyorsunuz?</h2>
-    <a href="edaoncel15@gmail.com" class="mail fade-in">edaoncel15@gmail.com</a>
+    <a href="mailto:edaoncel15@gmail.com" class="mail fade-in">edaoncel15@gmail.com</a>
   </section>
   <div id="footer-placeholder"></div>
 </main>
@@ -508,7 +554,7 @@
     const BG_LIGHT = 0xe0deda;
     const BG_DARK = 0x141414;
 
-    document.getElementById('modeToggle').addEventListener('click', async () => {
+    document.getElementById('modeToggle')?.addEventListener('click', async () => {
       isDark = !isDark;
       document.body.classList.toggle('dark-mode', isDark);
       document.getElementById('modeToggle').textContent = isDark ? '' : '';
@@ -649,6 +695,8 @@
 
 <script>
   const moodSections = [
+    { id: 'alveral-site', mood: 'alveral' },
+    { id: 'alveral-panel', mood: 'alveral' },
     { id: 'grm', mood: 'grm' },
     { id: 'zarif', mood: 'zarif' },
     { id: 'portfolyo', mood: 'portfolyo' }
@@ -677,50 +725,19 @@
       }
     });
   }, { threshold: 0.4 });
-  ['grm', 'zarif', 'portfolyo', 'iletisim'].forEach((id) => {
+  ['alveral-site', 'alveral-panel', 'grm', 'zarif', 'portfolyo', 'iletisim'].forEach((id) => {
     const el = document.getElementById(id);
     if (el) linkObserver.observe(el);
   });
 </script>
 
   <script>
-  fetch('header.html')
-    .then(response => response.text())
-    .then(data => {
-      document.getElementById('header-placeholder').innerHTML = data;
-
-      const hamburger = document.getElementById('hamburger');
-      const navLinks = document.getElementById('nav-links');
-      const modeToggle = document.getElementById('modeToggle');
-
-      // Hamburger tıklanınca: hem kendisi hem menü aynı class'ı paylaşsın
-      hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('active');
-        navLinks.classList.toggle('open');
-      });
-
-      // Link tıklanınca menüyü kapat
-      navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          hamburger.classList.remove('active');
-          navLinks.classList.remove('open');
-        });
-      });
-
-      // Mod değiştirme
-      modeToggle.addEventListener('click', () => {
-        document.body.classList.toggle('dark-mode');
-      });
-    })
-    .catch(err => console.error('Header yüklenemedi:', err));
-  </script>
-  <script>
   function loadComponent(url, elementId) {
     fetch(url)
       .then(response => response.text())
       .then(data => {
         document.getElementById(elementId).innerHTML = data;
-        
+
         // Eğer yüklenen dosya header ise hamburger menü eventlerini tekrar tetikle
         if (elementId === 'header-placeholder') {
           initHeaderEvents();
